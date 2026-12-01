@@ -11,7 +11,7 @@ Weak passwords are one of the most common ways hackers get into accounts. Attack
 
 ## How to use
 
-Just open `index.html` in any browser. No installs, no dependencies.
+Simply open the link in the description
 
 ## Built with
 
